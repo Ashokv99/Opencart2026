@@ -1,0 +1,2 @@
+Cd C:\workspacejava\july-2026\Opencart2026
+mvn test  
